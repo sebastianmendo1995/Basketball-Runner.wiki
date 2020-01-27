@@ -17,4 +17,6 @@ An infinite running game where the avatar is basketball player trying to dunk th
 * Phase 2 --> Set up the canvas with the obstacles and work on the logic of the project (score, how the data is gonna be store in Google Firebase)
 * Phase 3 --> Set the main character and collision with obstacles 
 
+## Frame
 
+[[https://github.com/sebastianmendo1995/basketballRunner/blob/master/assets/images/frame.png]]
